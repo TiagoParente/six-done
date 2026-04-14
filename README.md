@@ -1,4 +1,4 @@
-# Six Done 📋
+<img width="621" height="199" alt="six_done_logo" src="https://github.com/user-attachments/assets/0cb27f61-04e6-42bc-810b-f62e5397f612" />
 
 Um aplicativo open source para registrar e gerenciar suas tarefas diárias utilizando o **Método Ivy Lee**, uma técnica de produtividade simples e eficaz para maximizar sua produtividade.
 
